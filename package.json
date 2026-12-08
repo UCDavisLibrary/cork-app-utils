@@ -1,19 +1,61 @@
 {
   "name": "@ucd-lib/cork-app-utils",
   "version": "6.6.0",
-  "description": "Base classes for wiring client app code to event framework",
+  "description": "Utilities for building single-page apps (SPAs) at the UC Davis Library, including a global data flow and notification system.",
   "type": "module",
   "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./elements/*.js": "./elements/*.js",
+    "./elements/*": "./elements/*/index.js",
+    "./*": "./*"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "bin": {
     "cork-app-utils": "bin/cli.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ucd-library/cork-app-utils.git"
+  },
+  "corkTheme": {
+    "title": "Cork App Utils",
+    "docs": [
+      "index.js",
+      "lib/*.js",
+      "!lib/globals.js",
+      "!lib/BaseMixin.js"
+    ],
+    "guides": [
+      "README.md"
+    ],
+    "elements": [
+      "elements/*/*.js",
+      "!**/*.tpl.js",
+      "!**/index.js"
+    ],
+    "demos": [
+      "demos/*.js"
+    ]
+  },
   "author": "Justin Merz <jrmerz@ucdavis.edu>",
   "license": "MIT",
   "dependencies": {
     "fast-deep-equal": "^2.0.1",
     "fs-extra": "^7.0.1"
+  },
+  "peerDependencies": {
+    "@ucd-lib/cork-theme": "^1.0.0",
+    "lit": "^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@ucd-lib/cork-theme": {
+      "optional": true
+    },
+    "lit": {
+      "optional": true
+    }
   }
 }

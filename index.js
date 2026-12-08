@@ -13,17 +13,18 @@ import {setGlobal} from './lib/globals.js';
 import STATES from './lib/states.js';
 import digest from './lib/digest.js';
 import clearCache from './lib/clearCache.js';
+import CorkModalModel from './lib/CorkModalModel.js';
 
 setGlobal('lib', {
   BaseModel, BaseStore, BaseService,
   BaseMixin, Mixin, EventBus, LitCorkUtils,
   Registry, LruStore, getLogger, setLoggerConfig,
-  PayloadUtils, STATES, digest, clearCache
+  PayloadUtils, STATES, digest, clearCache, CorkModalModel
 })
 
 export {
   BaseModel, BaseStore, BaseService,
   BaseMixin, Mixin, EventBus, LitCorkUtils,
   Registry, LruStore, getLogger, setLoggerConfig,
-  PayloadUtils, STATES, digest, clearCache
+  PayloadUtils, STATES, digest, clearCache, CorkModalModel
 };
