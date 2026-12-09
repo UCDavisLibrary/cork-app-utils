@@ -15,13 +15,14 @@ import digest from './lib/digest.js';
 import clearCache from './lib/clearCache.js';
 import CorkModalModel from './lib/CorkModalModel.js';
 import IdGenerator from './lib/IdGenerator.js';
+import CorkToastModel from './lib/CorkToastModel.js';
 
 setGlobal('lib', {
   BaseModel, BaseStore, BaseService,
   BaseMixin, Mixin, EventBus, LitCorkUtils,
   Registry, LruStore, getLogger, setLoggerConfig,
   PayloadUtils, STATES, digest, clearCache, CorkModalModel,
-  IdGenerator
+  IdGenerator, CorkToastModel
 })
 
 export {
@@ -29,5 +30,5 @@ export {
   BaseMixin, Mixin, EventBus, LitCorkUtils,
   Registry, LruStore, getLogger, setLoggerConfig,
   PayloadUtils, STATES, digest, clearCache, CorkModalModel,
-  IdGenerator
+  IdGenerator, CorkToastModel
 };
