@@ -69,6 +69,7 @@ Start a new kind of data with the [CLI](#cli), then see the reference for [BaseM
 - **[clearCache](https://cork-theme.library.ucdavis.edu/extensions/cork-app-utils/clearCache):** empties cached data across models, e.g. after a save.
 - **[digest](https://cork-theme.library.ucdavis.edu/extensions/cork-app-utils/digest)** and **[PayloadUtils](https://cork-theme.library.ucdavis.edu/extensions/cork-app-utils/PayloadUtils):** make store ids for requests.
 - **[Modal](https://cork-theme.library.ucdavis.edu/elements/cork-app-modal):** `cork-app-modal`, an app-wide modal dialog opened with `CorkModalModel.show()` from anywhere in the app. Import it from `@ucd-lib/cork-app-utils/elements/cork-app-modal`. It needs `lit` and `@ucd-lib/cork-theme`.
+- **[IdGenerator](https://cork-theme.library.ucdavis.edu/extensions/cork-app-utils/IdGenerator):** makes element ids that won't collide with other pages' in an SPA, e.g. to link a label to its input.
 - **[Mixin](https://cork-theme.library.ucdavis.edu/extensions/cork-app-utils/Mixin):** applies mixins to a class, as in `Mixin(LitElement).with(LitCorkUtils)`.
 
 ## CLI
