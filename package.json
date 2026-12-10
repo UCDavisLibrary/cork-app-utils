@@ -1,6 +1,6 @@
 {
   "name": "@ucd-lib/cork-app-utils",
-  "version": "6.6.0",
+  "version": "6.7.0",
   "description": "Utilities for building single-page apps (SPAs) at the UC Davis Library, including a global data flow and notification system.",
   "type": "module",
   "main": "index.js",
